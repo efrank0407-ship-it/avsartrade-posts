@@ -1,0 +1,12 @@
+{
+  "date": "29 DEC 2026",
+  "category": "RISK MANAGEMENT",
+  "headline": "The 1% Rule",
+  "points": ["Never risk more than 1% of your capital on a single trade.",
+             "Set your stop-loss before you enter, and don't move it to avoid a loss.",
+             "Size the position from the stop distance, not from a hunch.",
+             "Small losses keep you in the game long enough to catch big wins."],
+  "example": "₹5,00,000 capital → max risk ₹5,000. Stop 50 pts away → size 100 shares.",
+  "quote": "Protect your capital first. Profits follow traders who survive.",
+  "quote_by": "AvsarTrade"
+}
