@@ -1,11 +1,12 @@
 {
-  "mode": "open",
+  "mode": "close",
   "date": "28 DEC 2026",
-  "ref_date": "24 DEC 2026",
-  "rows": [{"name": "NIFTY 50", "value": "25,280.40", "chg": "-0.96%"},
-           {"name": "SENSEX", "value": "82,179.20", "chg": "-0.95%"}],
-  "tag": "NEWS TO WATCH",
-  "headline": "IIP data, GIFT Nifty up",
-  "body": "GIFT Nifty near 25,429 hints at a mildly positive start. November IIP data due today; FIIs sold ₹1,855 cr on Dec 24.",
-  "sources": ["Business Today", "DSIJ"]
+  "ref_date": "28 DEC 2026",
+  "rows": [{"name": "NIFTY 50", "value": "25,390.65", "chg": "+0.44%"},
+           {"name": "SENSEX", "value": "82,519.08", "chg": "+0.41%"},
+           {"name": "BANK NIFTY", "value": "63,391.75", "chg": "+0.66%"}],
+  "tag": "WHAT MOVED TODAY",
+  "headline": "IT, banks fuel recovery",
+  "body": "Markets reversed early losses on buying in IT, realty and banking stocks. Nifty IT led with +0.92%; metals and media lagged.",
+  "sources": ["ANI", "DSIJ"]
 }
