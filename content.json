@@ -1,12 +1,11 @@
 {
-  "mode": "close",
-  "date": "28 DEC 2026",
+  "mode": "open",
+  "date": "29 DEC 2026",
   "ref_date": "28 DEC 2026",
   "rows": [{"name": "NIFTY 50", "value": "25,390.65", "chg": "+0.44%"},
-           {"name": "SENSEX", "value": "82,519.08", "chg": "+0.41%"},
-           {"name": "BANK NIFTY", "value": "63,391.75", "chg": "+0.66%"}],
-  "tag": "WHAT MOVED TODAY",
-  "headline": "IT, banks fuel recovery",
-  "body": "Markets reversed early losses on buying in IT, realty and banking stocks. Nifty IT led with +0.92%; metals and media lagged.",
-  "sources": ["ANI", "DSIJ"]
+           {"name": "SENSEX", "value": "82,519.08", "chg": "+0.41%"}],
+  "tag": "NEWS TO WATCH",
+  "headline": "Cautious positive start",
+  "body": "GIFT Nifty at 25,418 hints at a mildly positive open. Brent near $91 after US strikes on Cuba; Wall Street ended lower.",
+  "sources": ["Kotak Neo", "Upstox"]
 }
