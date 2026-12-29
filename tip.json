@@ -6,7 +6,7 @@
              "Set your stop-loss before you enter, and don't move it to avoid a loss.",
              "Size the position from the stop distance, not from a hunch.",
              "Small losses keep you in the game long enough to catch big wins."],
-  "example": "₹5,00,000 capital → max risk ₹5,000. Stop 50 pts away → size 100 shares.",
-  "quote": "Protect your capital first. Profits follow traders who survive.",
-  "quote_by": "AvsarTrade"
+  "example": "Illustrative: ₹5,00,000 capital → max risk ₹5,000. Stop ₹50 away → 100 shares.",
+  "quote": "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.",
+  "quote_by": "Warren Buffett"
 }
