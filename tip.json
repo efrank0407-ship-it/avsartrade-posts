@@ -1,12 +1,14 @@
 {
-  "date": "29 DEC 2026",
-  "category": "RISK MANAGEMENT",
-  "headline": "The 1% Rule",
-  "points": ["Never risk more than 1% of your capital on a single trade.",
-             "Set your stop-loss before you enter, and don't move it to avoid a loss.",
-             "Size the position from the stop distance, not from a hunch.",
-             "Small losses keep you in the game long enough to catch big wins."],
-  "example": "Illustrative: ₹5,00,000 capital → max risk ₹5,000. Stop ₹50 away → 100 shares.",
-  "quote": "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.",
-  "quote_by": "Warren Buffett"
+  "date": "30 DEC 2026",
+  "category": "TECHNICAL ANALYSIS",
+  "headline": "Support & Resistance",
+  "points": [
+    "Support: a zone where buying has stopped falls before.",
+    "Resistance: a zone where selling has capped rises before.",
+    "Treat them as zones, not exact lines. Wait for confirmation.",
+    "Broken resistance often turns into new support (and vice versa)."
+  ],
+  "example": "Illustrative: price bounces near ₹500 three times, so ₹490-510 is a support zone.",
+  "quote": "Levels don't predict the future. They show where to pay attention.",
+  "quote_by": "AvsarTrade"
 }
