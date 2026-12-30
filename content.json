@@ -1,11 +1,11 @@
 {
-  "mode": "close",
-  "date": "29 DEC 2026",
+  "mode": "open",
+  "date": "30 DEC 2026",
   "ref_date": "29 DEC 2026",
   "rows": [{"name": "NIFTY 50", "value": "25,274.85", "chg": "-0.46%"},
            {"name": "SENSEX", "value": "82,181.98", "chg": "-0.41%"}],
-  "tag": "WHAT MOVED TODAY",
-  "headline": "Crude, rupee weigh on D-St",
-  "body": "Brent near $91 and a weaker rupee hit sentiment on F&O expiry day. PSU banks fell over 1.8%; pharma was the only gaining sector.",
-  "sources": ["Business Standard", "The Tribune"]
+  "tag": "NEWS TO WATCH",
+  "headline": "GIFT Nifty signals gains",
+  "body": "GIFT Nifty trades above 25,440 as Brent slips below $89. FIIs were net buyers of ₹4,731 cr; US Fed minutes in focus.",
+  "sources": ["Business Standard", "Business League"]
 }
