@@ -1,11 +1,11 @@
 {
   "mode": "open",
-  "date": "30 DEC 2026",
-  "ref_date": "29 DEC 2026",
-  "rows": [{"name": "NIFTY 50", "value": "25,274.85", "chg": "-0.46%"},
-           {"name": "SENSEX", "value": "82,181.98", "chg": "-0.41%"}],
+  "date": "31 DEC 2026",
+  "ref_date": "30 DEC 2026",
+  "rows": [{"name": "NIFTY 50", "value": "25,078.65", "chg": "-0.78%"},
+           {"name": "SENSEX", "value": "81,546.42", "chg": "-0.77%"}],
   "tag": "NEWS TO WATCH",
-  "headline": "GIFT Nifty signals gains",
-  "body": "GIFT Nifty trades above 25,440 as Brent slips below $89. FIIs were net buyers of ₹4,731 cr; US Fed minutes in focus.",
-  "sources": ["Business Standard", "Business League"]
+  "headline": "Year-end: weak start seen",
+  "body": "GIFT Nifty hints at a negative open on the year's final trading day as most Asian markets fall, after Sensex shed 636 pts on Wednesday.",
+  "sources": ["Business Standard", "Kotak Neo"]
 }
