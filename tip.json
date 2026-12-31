@@ -1,14 +1,14 @@
 {
-  "date": "30 DEC 2026",
-  "category": "TECHNICAL ANALYSIS",
-  "headline": "Support & Resistance",
+  "date": "31 DEC 2026",
+  "category": "MARKET BASICS",
+  "headline": "Nifty 50 vs Sensex",
   "points": [
-    "Support: a zone where buying has stopped falls before.",
-    "Resistance: a zone where selling has capped rises before.",
-    "Treat them as zones, not exact lines. Wait for confirmation.",
-    "Broken resistance often turns into new support (and vice versa)."
+    "Nifty 50 tracks 50 large companies listed on the NSE.",
+    "Sensex tracks 30 large companies listed on the BSE.",
+    "Both are weighted by free-float market cap, not total market cap.",
+    "They usually move together, since many heavyweight stocks overlap."
   ],
-  "example": "Illustrative: price bounces near ₹500 three times, so ₹490-510 is a support zone.",
-  "quote": "Levels don't predict the future. They show where to pay attention.",
+  "example": "Base values: Nifty started at 1,000 (Nov 1995); Sensex at 100 (base year 1978-79).",
+  "quote": "Know what the index measures before you react to what it does.",
   "quote_by": "AvsarTrade"
 }
