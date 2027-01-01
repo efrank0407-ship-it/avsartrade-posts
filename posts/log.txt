@@ -4,3 +4,4 @@
 2026-12-30 open ig=FAILED(permission #10) tg=15
 2026-12-31 open ig=FAILED(permission #10) tg=25
 2027-01-01 open ig=FAILED(permission #10) tg=29
+2027-01-01 close ig=FAILED(permission #10) tg=31
