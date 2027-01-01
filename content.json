@@ -1,11 +1,11 @@
 {
   "mode": "open",
-  "date": "31 DEC 2026",
-  "ref_date": "30 DEC 2026",
-  "rows": [{"name": "NIFTY 50", "value": "25,078.65", "chg": "-0.78%"},
-           {"name": "SENSEX", "value": "81,546.42", "chg": "-0.77%"}],
+  "date": "01 JAN 2027",
+  "ref_date": "31 DEC 2026",
+  "rows": [{"name": "NIFTY 50", "value": "25,309.90", "chg": "+0.92%"},
+           {"name": "SENSEX", "value": "82,249.19", "chg": "+0.86%"}],
   "tag": "NEWS TO WATCH",
-  "headline": "Year-end: weak start seen",
-  "body": "GIFT Nifty hints at a negative open on the year's final trading day as most Asian markets fall, after Sensex shed 636 pts on Wednesday.",
-  "sources": ["Business Standard", "Kotak Neo"]
+  "headline": "Oil spike clouds 2027 open",
+  "body": "GIFT Nifty at 25,207.50 hints at a weak New Year start as Brent jumps 7.1% to $90.33 on West Asia supply fears. Auto sales, GST data due.",
+  "sources": ["Business Standard", "DSIJ"]
 }
